@@ -1,0 +1,43 @@
+body{
+    padding: 0;
+}
+.heading{
+    color: goldenrod;
+}
+.maintitle{
+    color: goldenrod;
+}
+a:visited{
+    color:rgba(48, 135, 211, 0.537);
+}
+a:hover{
+    color: green;
+}
+a:link{
+    color: yellow;
+}
+body{
+    background-color:brown;
+}
+.body{
+    color: bisque;
+}
+h2{
+    color: goldenrod;
+}
+p{
+    color: bisque;
+}
+table, th, td{
+    border: 1px solid bisque;
+    color: bisque;
+}
+legend{
+    color: bisque;
+}
+fieldset{
+    color: bisque;
+}
+button{
+    color: green;
+}
